@@ -74,10 +74,10 @@
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Google_AI_Studio_icon_%28May_2026%29.svg/960px-Google_AI_Studio_icon_%28May_2026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260531120721" title="Google AI Studio" alt="Google AI Studio" width="38" height="38"/>
   <img src="https://jetstream.blog/wp-content/uploads/2026/04/Google-Home-Google-Workspace.jpg" title="Google workspace" alt="Google workspace" width="90" height="38"/>
   <img src="https://img.icons8.com/?size=100&id=g7UKWvv49CoI&format=png&color=000000" title="Microsoft" alt="Microsoft" width="38" height="38"/>
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/odoo.webp" title="Odoo" alt="Odoo" width="90" height="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/odoo.webp" title="Odoo" alt="Odoo" width="85" height="36"/>
   <img src="https://img.icons8.com/?size=100&id=16632&format=png&color=000000" title="OS" alt="OS" width="38" height="38" /> 
   <img src="https://img.icons8.com/?size=100&id=zQjzFjPpT2Ek&format=png&color=000000" title="Claude" alt="Claude" width="38" height="38" />
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/adobe.webp" title="Adobe" alt="Adobe" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/adobe.webp" title="Adobe" alt="Adobe" width="36" height="36" />
   
 </div>
 
