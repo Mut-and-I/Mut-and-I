@@ -97,7 +97,7 @@
 ---
 <p>
     <a href="http://linkedin.com/in/mutandi-kalaluka">
-      <img width="120" height="40" src="https://cdn.uconnectlabs.com/wp-content/uploads/sites/46/2022/08/Linkedin-Logo-e1660320077673-300x93.png" alt="LinkedIn"/>
+      <img width="120" height="40" src="https://cdn.uconnectlabs.com/wp-content/uploads/sites/46/2022/08/Linkedin-Logo-e1660320077673-300x93.png" title="Head to LinkedIn Profile" alt="LinkedIn"/>
     </a>
  </p>
  
