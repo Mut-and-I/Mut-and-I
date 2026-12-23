@@ -1,30 +1,29 @@
 <div align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4D16AQGgPHDoa_6MZA/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1729776337554?e=1799884800&v=beta&t=8iDdb5hlGr3aTTvSqqVJT_p8S-Dg72bpMMpUadNVZD8" BI" alt="A little space to be creative" width="792" height="198" />
+  <img src="https://media.licdn.com/dms/image/v2/D4D16AQGgPHDoa_6MZA/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1729776337554?e=1799884800&v=beta&t=8iDdb5hlGr3aTTvSqqVJT_p8S-Dg72bpMMpUadNVZD8" alt="A little space to be creative" width="792" height="198" />
   <h1>Hi there, I'm Mutandi 👋</h1>
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Monsterant&size=21&pause=1000&color=2683AC&width=1200&lines=Bridging+business%2C+computing%2C+creative+storytelling+and+hands-on+tinkering+one+experiment+at+a+time." alt="Typing SVG"/></a>
 </div>
 
 ---
----
 
 ### 🧪 Welcome to My Open Lab
-`I believe the best ideas happen when different worlds collide. Guided by a habit to **_learn, unlearn and relearn_**, I hope to use this space as a curiosity workshop that connects code, data, creative storytelling, business strategy, physical hardware and teaching.`
+> I believe the best ideas happen when different worlds collide. Guided by a habit to **_learn, unlearn and relearn_**, this is my curiosity workshop connecting code, data, storytelling, business operations, hardware and teaching.
 
-👇 **Click any drawer below to see how I explore each area:**
+👇 **Open any drawer below to see how I explore each area:**
 
 <details>
-  <summary>💻 <b>Computing, Data & AI Sandbox</b> (Click to expand)</summary>
+  <summary>💻 <b>Computing, Data & AI Sandbox</b></summary>
   <br>
   <ul>
-    <li>Reviving and modernizing legacy <b>Firebase</b> prototypes for clean, everyday usability.</li>
-    <li>Experimenting with <b>Google AI Studio</b> to build practical prompts and lightweight tools.</li>
-    <li>Turning messy numbers into clear visual stories with <b>Power BI</b> and <b>Python</b>.</li>
+    <li>Reviving and modernizing older <b>Firebase</b> prototypes for clean, everyday usability.</li>
+    <li>Experimenting with <b>Google AI Studio</b> to build practical prompts and lightweight helpers.</li>
+    <li>Turning messy numbers and operational data into clearer stories with <b>Power BI</b>, <b>Power Query</b>, and <b>Python</b>.</li>
   </ul>
 </details>
 
 <details>
-  <summary>🎨 <b>Creative Marketing & Visual Thinking</b> (Click to expand)</summary>
+  <summary>🎨 <b>Creative Marketing & Visual Thinking</b> </summary>
   <br>
   <ul>
     <li>Drawing on my background in <b>account management & digital marketing</b> to make technical tools human and engaging.</li>
@@ -33,7 +32,7 @@
 </details>
 
 <details>
-  <summary>🤖 <b>STEM Lab & Hardware Tinkering</b> (Click to expand)</summary>
+  <summary>🤖 <b>STEM Lab & Hardware Tinkering</b> </summary>
   <br>
   <ul>
     <li>Hands-on sessions with <b>Arduino</b>, sensors, and microcontrollers.</li>
@@ -42,12 +41,12 @@
 </details>
 
 <details>
-  <summary>🌱 <b>Sustainability, Business & Education</b> (Click to expand)</summary>
+  <summary>🌱 <b>Sustainability, Business & Education</b></summary>
   <br>
   <ul>
-    <li><b>Business & Operations:</b> Finding practical ways to simplify workflows and solve real problems.</li>
+    <li><b>Business & Operations:</b> Testing practical ways to simplify day-to-day workflows and bridge the gap between business needs and IT tools.</li>
     <li><b>Sustainability & ESG:</b> Reading and researching greener systems, circularity, and resource efficiency.</li>
-    <li><b>Education Leadership:</b> Using my <i>PGDip in Education Leadership & Teaching Methodology</i> to structure knowledge so anyone can learn it.</li>
+    <li><b>Education Leadership:</b> Using my <i>PGDip in Education Leadership & Teaching Methodology</i> to break ideas down so anyone can learn them.</li>
   </ul>
 </details>
 
