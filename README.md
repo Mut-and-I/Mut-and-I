@@ -1,5 +1,6 @@
 <div align="center">
-  <h1>Hi, I'm Mutandi Kalaluka 👋</h1>
+  <img src="https://media.licdn.com/dms/image/v2/D4D16AQGgPHDoa_6MZA/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1729776337554?e=1799884800&v=beta&t=8iDdb5hlGr3aTTvSqqVJT_p8S-Dg72bpMMpUadNVZD8" BI" alt="A little space to be creative" width="792" height="198" />
+  <h1>Hi there, I'm Mutandi 👋</h1>
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Monsterant&size=21&pause=1000&color=2683AC&width=1200&lines=Bridging+business%2C+computing%2C+creative+storytelling+and+hands-on+tinkering+one+experiment+at+a+time." alt="Typing SVG"/></a>
 </div>
@@ -8,7 +9,7 @@
 ---
 
 ### 🧪 Welcome to My Open Lab
-I believe the best ideas happen when different worlds collide. Instead of staying boxed into one title, I treat this space as a **curiosity workshop** that hopes to connect code, data, creative storytelling, business strategy, physical hardware and teaching.
+`I believe the best ideas happen when different worlds collide. Guided by a habit to **_learn, unlearn and relearn_**, I hope to use this space as a curiosity workshop that connects code, data, creative storytelling, business strategy, physical hardware and teaching.`
 
 👇 **Click any drawer below to see how I explore each area:**
 
